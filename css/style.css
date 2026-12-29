@@ -442,7 +442,7 @@ body {
 
 .fv {
   height: 554px;
-  background: url("../img/onomichi_fv_spbg.png") no-repeat center top/contain;
+  background: url("../img/onomichi_fv_spbg.webp") no-repeat center top/contain;
   border-radius: 0 0 20px 20px;
 }
 @media screen and (min-width: 376px) {
@@ -452,7 +452,7 @@ body {
 }
 @media screen and (min-width: 600px) {
   .fv {
-    background: url("../img/onomichi_fv_pcbg.png") no-repeat center top/cover;
+    background: url("../img/onomichi_fv_pcbg.webp") no-repeat center top/cover;
   }
 }
 @media screen and (min-width: 900px) {
